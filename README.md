@@ -1,4 +1,4 @@
-Unblocked game assemblage chat repo
+Unblocked game assemblage chat repo for cloudflare workers
 
 feel free to fork or whatever
 
