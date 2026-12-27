@@ -9,7 +9,7 @@ feel free to fork or whatever
    ```bash
    npm install
    ```
-2. Deploy the project!
+2. Deploy the project
    ```bash
    npx wrangler deploy
    ```
